@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#050611">
+  <meta name="color-scheme" content="dark">
+  <meta name="format-detection" content="telephone=no,email=no,address=no">
+  <title>给巧榆的 2027 跨年烟花｜一起看烟花</title>
+  <meta name="description" content="你想看的烟花，我用代码给你放一场。12 月 31 日 23:59:55 准时开场，伴着音乐一起跨年。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yyyfsggs.github.io/yanhuo-qiaoyu-2027/">
+  <meta property="og:title" content="给巧榆的 2027 跨年烟花秀">
+  <meta property="og:description" content="点亮夜空，把这场烟花送给想一起跨年的人。">
+  <meta property="og:image" content="https://yyyfsggs.github.io/yanhuo-qiaoyu-2027/share-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://yyyfsggs.github.io/yanhuo-qiaoyu-2027/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css?v=2027-release-30s-d">
+</head>
+<body>
+  <main id="app" data-state="invite">
+    <canvas id="stage" aria-label="跨年烟花动画"></canvas>
+
+    <section id="intro" class="layer intro" aria-labelledby="intro-title">
+      <p class="intro-kicker"><span></span>2027 · 跨年之夜<span></span></p>
+      <h1 id="intro-title" class="intro-title">
+        <span class="title-line title-warm">一起看</span>
+        <span class="title-line title-gold">烟花</span>
+      </h1>
+      <p class="dedication"><span>for</span> 巧榆</p>
+      <button id="startButton" class="primary-button" type="button" aria-label="点亮夜空，开始烟花秀">
+        <span class="button-star" aria-hidden="true">✦</span>
+        <span class="button-label">点亮夜空</span>
+      </button>
+      <p class="intro-hint"><span>《零距离的思念》</span><i></i><span>温柔版试听</span></p>
+      <p class="midnight-note">12 月 31 日 23:59:55 <span>准时同放</span></p>
+    </section>
+
+    <header id="hud" class="hud" aria-label="播放控制">
+      <div class="hud-brand">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>2027 · 跨年烟花</span>
+      </div>
+      <button id="muteButton" class="icon-button" type="button" aria-label="静音" aria-pressed="false">
+        <svg class="icon-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.6l4.7 4V5.5l-4.7 4H4Z" fill="currentColor"/><path d="M15.5 9.2a4.2 4.2 0 0 1 0 5.6M18 6.8a7.6 7.6 0 0 1 0 10.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <svg class="icon-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.6l4.7 4V5.5l-4.7 4H4Z" fill="currentColor"/><path d="m16 9 5 6m0-6-5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+
+    <section id="finale" class="layer finale" aria-labelledby="finale-title" aria-hidden="true">
+      <div class="finale-inner">
+        <p class="finale-kicker">HAPPY NEW YEAR · 2027</p>
+        <h2 id="finale-title" class="finale-title">新年快乐</h2>
+        <div class="finale-rule"><i></i><span>✦</span><i></i></div>
+        <p class="finale-wish">致最好的闺蜜 · 巧榆</p>
+        <p id="blessingLine" class="blessing-line" aria-live="polite">愿巧榆新岁常欢愉，年年皆胜意，眼里有星辰，心里有繁花。</p>
+        <button id="replayButton" class="replay-button" type="button"><span aria-hidden="true">✦</span> 再放一场</button>
+        <p class="finale-share">把这场烟花，送给想一起跨年的人</p>
+      </div>
+    </section>
+
+    <div id="rotateTip" class="rotate-tip">横屏观看，烟花更盛大</div>
+    <div id="srStatus" class="sr-only" role="status" aria-live="polite"></div>
+    <noscript><div class="noscript">请开启 JavaScript 来观看这场烟花。</div></noscript>
+    <audio id="music" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/b7/48/d2b74889-1c9a-8e48-a9ed-0374f6cac12d/mzaf_14181147158269636823.plus.aac.p.m4a" preload="metadata" playsinline loop></audio>
+  </main>
+  <script src="show.js?v=2027-release-30s-d"></script>
+</body>
+</html>
